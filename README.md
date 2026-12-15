@@ -1,5 +1,9 @@
 # 🎮 EmuStack
 
+> **English overview:** EmuStack is a local Linux control plane for organizing and isolating emulator environments. It separates profile data and agent networks, validates paths, limits mounts and exposes its dashboard on loopback by default. It also includes storage snapshots, integrity manifests and runtime acceptance checks. The 20 configured profiles do not imply that 20 consoles are fully emulated. No copyrighted ROMs, BIOS or proprietary keys are distributed.
+>
+> **Engineering review:** [CI workflow](.github/workflows/ci.yml) · [Installation](docs/INSTALLATION.md) · [Configuration](docs/CONFIGURATION.md). CI describes intended checks; consult individual run results for actual outcomes. The detailed Portuguese guide is retained below.
+
 <p align="center">
   <strong>Um painel local para organizar, isolar e auditar ambientes de emulação no Linux.</strong><br>
   Um perfil por sistema · dados separados · execução verificável · sem ROMs distribuídas
